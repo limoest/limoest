@@ -34,4 +34,20 @@
       </a>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <b>✈️ <a href="https://github.com/limoest/sspanel-checkin">SSPanel 值机 (sspanel-checkin)</a></b><br/>
+      <sub>✈️ SSPanel 值机 — 通用 SSPanel（SSPanel-UIM / Malio / Metron）面板每日自动签到脚本，支持 ScriptCat 后台定时值机、多域名切换、公告页防误判与登录态安全复用</sub><br/><br/>
+      <a href="https://github.com/limoest/sspanel-checkin/releases">
+        <img src="https://img.shields.io/github/stars/limoest/sspanel-checkin?style=flat-square&color=007AFF" alt="Stars" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <b>⛵ <a href="https://github.com/limoest/gitferry">GitHub 渡口 (GitFerry)</a></b><br/>
+      <sub>GitHub 渡口 (GitFerry) — 通用油猴脚本，国内网络顺畅摆渡直达 GitHub，支持镜像跳转、Release/Raw/Clone 加速与一键测速</sub><br/><br/>
+      <a href="https://github.com/limoest/gitferry/releases">
+        <img src="https://img.shields.io/github/stars/limoest/gitferry?style=flat-square&color=007AFF" alt="Stars" />
+      </a>
+    </td>
+  </tr>
 </table>
