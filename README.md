@@ -42,20 +42,3 @@
     </td>
   </tr>
 </table>
-
----
-
-### 📊 GitHub Overview
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=limoest&show_icons=true&hide_border=true&bg_color=00000000&title_color=58A6FF&icon_color=58A6FF&text_color=C9D1D9" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=limoest&show_icons=true&hide_border=true&bg_color=00000000&title_color=007AFF&icon_color=007AFF&text_color=24292F" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api?username=limoest&show_icons=true&hide_border=true&bg_color=00000000&title_color=007AFF&icon_color=007AFF&text_color=24292F" alt="Limo's GitHub Stats" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=limoest&layout=compact&hide_border=true&bg_color=00000000&title_color=58A6FF&text_color=C9D1D9" />
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=limoest&layout=compact&hide_border=true&bg_color=00000000&title_color=007AFF&text_color=24292F" />
-    <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=limoest&layout=compact&hide_border=true&bg_color=00000000&title_color=007AFF&text_color=24292F" alt="Top Languages" />
-  </picture>
-</div>
