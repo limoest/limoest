@@ -21,7 +21,7 @@
   <tr>
     <td width="50%" valign="top">
       <b>🍎 <a href="https://github.com/limoest/AirBridge">AirBridge</a></b><br/>
-      <sub>安卓原生 Apple AirDrop（隔空投送）跨生态互传工具，支持 BLE 蓝牙唤醒 + AWDL 高速直连、苹果风格圆形设备网格与系统悬浮分享弹窗。</sub><br/><br/>
+      <sub>让你的安卓设备用上苹果隔空投送（AirDrop）——支持 BLE 蓝牙唤醒 + AWDL 高速直连、苹果风格圆形设备网格与系统悬浮分享弹窗。</sub><br/><br/>
       <a href="https://github.com/limoest/AirBridge/releases/latest">
         <img src="https://img.shields.io/github/v/release/limoest/AirBridge?style=flat-square&label=Latest%20Release&color=007AFF" alt="Latest Release" />
       </a>
